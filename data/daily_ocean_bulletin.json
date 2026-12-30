@@ -2,7 +2,7 @@
   "system": "OceanPulse - Sri Lanka EEZ Marine Telemetry Engine",
   "status": "OPERATIONAL",
   "eez_coverage": "4.5°N - 10.4°N, 78.6°E - 83.8°E",
-  "last_telemetry_sync": "2026-12-30T16:36:09.277983+05:30",
+  "last_telemetry_sync": "2026-12-31T01:53:05.651783+05:30",
   "active_pfz_clusters": 5,
   "buoy_stations": [
     {
@@ -28,13 +28,13 @@
     }
   ],
   "marine_weather_summary": "Southwest monsoon transition, moderate swell 1.4m - 1.8m in western offshore zone.",
-  "bulletin_date": "2026-12-30",
-  "telemetry_cycle": "SLST 16:36:09 Observation Cycle",
+  "bulletin_date": "2026-12-31",
+  "telemetry_cycle": "SLST 01:53:05 Observation Cycle",
   "marine_metrics": {
-    "mean_sst_celsius": 28.34,
-    "avg_wave_height_m": 1.27,
-    "wind_speed_knots": 16.3,
-    "active_vessels_monitored": 147,
-    "pfz_hotspots_detected": 7
+    "mean_sst_celsius": 27.88,
+    "avg_wave_height_m": 1.51,
+    "wind_speed_knots": 14.9,
+    "active_vessels_monitored": 163,
+    "pfz_hotspots_detected": 5
   }
 }
